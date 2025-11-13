@@ -1,0 +1,7 @@
+@import "tailwindcss/preflight";
+@import "tailwindcss";
+
+/* small helper styles */
+body {
+  background-color: rgb(248 250 252);
+}
